@@ -1,0 +1,5 @@
+{
+  "name": "JobLogger",
+  "description": "A minimalist, persistent task counter and logger with daily analytics and AI-powered productivity insights.",
+  "requestFramePermissions": []
+}
